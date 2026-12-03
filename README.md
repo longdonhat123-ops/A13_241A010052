@@ -1,18 +1,9 @@
-# A12\_241A010052
+A13_241A010052
 
-
-
-Tên: Đỗ Nhật Long 
-
-
+Tên: Đỗ Nhật Long
 
 MSSV: 241A010052
 
+Bài tập: A13 SQLite (2): CRUD hoàn chỉnh
 
-
-bài tập: A12 SQLite (1): tạo CSDL, thêm \& truy vấn dữ liệu
-
-
-
-Link video 2p: https://drive.google.com/file/d/1kRY\_wcFIIn\_UdVA3AYejh6kO\_\_g1-047/view?usp=sharing
-
+Link video: https://drive.google.com/file/d/1DH9k1lTSGGMUzOzdW3PuiAMuQTOXq33C/view?usp=sharing
