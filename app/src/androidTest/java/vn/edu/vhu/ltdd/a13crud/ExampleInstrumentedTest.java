@@ -1,4 +1,4 @@
-package vn.edu.vhu.ltdd.a12sqlite;
+package vn.edu.vhu.ltdd.a13crud;
 
 import android.content.Context;
 

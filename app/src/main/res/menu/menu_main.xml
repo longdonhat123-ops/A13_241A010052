@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- SearchView nằm ngay trên thanh công cụ.
+         actionViewClass phải dùng lớp của androidx, trùng với lớp
+         ta ép kiểu trong onCreateOptionsMenu. -->
+    <item
+        android:id="@+id/action_tim"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/tim_kiem"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_sap_xep"
+        android:title="@string/sap_xep"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_sx_ten"
+                android:title="@string/sx_theo_ten" />
+            <item
+                android:id="@+id/action_sx_diem"
+                android:title="@string/sx_theo_diem" />
+            <item
+                android:id="@+id/action_sx_ma"
+                android:title="@string/sx_theo_ma" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_xoa_het"
+        android:title="@string/xoa_het"
+        app:showAsAction="never" />
+
+</menu>

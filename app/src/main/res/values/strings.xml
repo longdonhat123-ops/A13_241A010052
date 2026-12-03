@@ -1,18 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">A12_241A010052</string>
-    <string name="title">Lab A12 – Quản lý sinh viên (SQLite)</string>
-    <string name="hint_ma_sv">MSSV (10 số)</string>
-    <string name="hint_ho_ten">Họ và tên</string>
-    <string name="hint_lop">Lớp</string>
-    <string name="hint_diem">Điểm</string>
-    <string name="them">Thêm vào CSDL</string>
-    <string name="thong_ke">Tổng: %1$d sinh viên · Điểm trung bình: %2$.2f</string>
-    <string name="ma_lop_format">%1$s · %2$s</string>
-    <string name="da_them">Đã thêm, id = %1$d</string>
-    <string name="err_ma_sv">MSSV phải gồm đúng 10 chữ số</string>
-    <string name="err_ho_ten">Chưa nhập họ tên</string>
-    <string name="err_diem">Điểm phải là số</string>
-    <string name="err_diem_range">Điểm phải từ 0 đến 10</string>
-    <string name="err_trung_ma">MSSV này đã tồn tại trong CSDL</string>
+    <!-- TODO: thay 2201234567 bằng MSSV của bạn -->
+    <string name="app_name">A13 Quản lý SV – 241A010052</string>
+
+    <!-- Danh sách -->
+    <string name="dang_tai">Đang tải…</string>
+    <string name="chua_co_du_lieu">Chưa có sinh viên nào.\nBấm nút + để thêm.</string>
+    <string name="khong_tim_thay">Không tìm thấy sinh viên nào khớp từ khóa.</string>
+    <string name="tong_so">Tổng số</string>
+    <string name="diem_tb">Điểm TB</string>
+
+    <!-- Menu -->
+    <string name="tim_kiem">Tìm kiếm</string>
+    <string name="goi_y_tim">Tìm theo tên, mã SV hoặc lớp…</string>
+    <string name="sap_xep">Sắp xếp</string>
+    <string name="sx_theo_ten">Theo họ tên (A→Z)</string>
+    <string name="sx_theo_diem">Theo điểm (cao→thấp)</string>
+    <string name="sx_theo_ma">Theo mã sinh viên</string>
+    <string name="xoa_het">Xóa toàn bộ danh sách</string>
+
+    <!-- Hộp thoại -->
+    <string name="hoi_xoa_tieu_de">Xóa sinh viên?</string>
+    <string name="hoi_xoa_noi_dung">Xóa \"%1$s\" khỏi cơ sở dữ liệu?</string>
+    <string name="hoi_xoa_het_tieu_de">Xóa toàn bộ?</string>
+    <string name="hoi_xoa_het_noi_dung">Thao tác này xóa %1$d sinh viên và không có nút hoàn tác.</string>
+    <string name="huy">Hủy</string>
+    <string name="xoa">Xóa</string>
+    <string name="xoa_het_nut">Xóa hết</string>
+
+    <!-- Thông báo -->
+    <string name="da_luu">Đã lưu</string>
+    <string name="da_xoa">Đã xóa %1$s</string>
+    <string name="da_xoa_n">Đã xóa %1$d dòng</string>
+    <string name="hoan_tac">Hoàn tác</string>
+    <string name="khong_co_gi_de_xoa">Danh sách đang trống</string>
+
+    <!-- Màn hình nhập -->
+    <string name="tieu_de_them">Thêm sinh viên</string>
+    <string name="tieu_de_sua">Sửa thông tin</string>
+    <string name="nut_them">Thêm</string>
+    <string name="nut_cap_nhat">Cập nhật</string>
+    <string name="nhan_ma_sv">Mã sinh viên *</string>
+    <string name="nhan_ho_ten">Họ và tên *</string>
+    <string name="nhan_lop">Lớp</string>
+    <string name="nhan_diem">Điểm trung bình (0–10)</string>
+    <string name="nhan_email">Email</string>
+    <string name="hint_ma_sv">2201234567</string>
+    <string name="hint_ho_ten">Nguyễn Văn A</string>
+    <string name="hint_lop">CNTT K22</string>
+    <string name="hint_diem">8.5</string>
+    <string name="hint_email">a.nv@vhu.edu.vn</string>
+
+    <!-- Lỗi -->
+    <string name="loi_ma_trong">Chưa nhập mã sinh viên</string>
+    <string name="loi_ten_trong">Chưa nhập họ tên</string>
+    <string name="loi_diem_khong_phai_so">Điểm phải là số, ví dụ 8.5</string>
+    <string name="loi_diem_ngoai_khoang">Điểm phải nằm trong khoảng 0–10</string>
+    <string name="loi_email">Email phải có ký tự @</string>
+    <string name="loi_ma_trung">Mã sinh viên này đã tồn tại</string>
+    <string name="loi_khong_con">Bản ghi không còn trong cơ sở dữ liệu</string>
 </resources>

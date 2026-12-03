@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "vn.edu.vhu.ltdd.a12sqlite"
+    namespace = "vn.edu.vhu.ltdd.a13crud"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "vn.edu.vhu.ltdd.a12sqlite"
+        applicationId = "vn.edu.vhu.ltdd.a13crud"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
